@@ -20,7 +20,7 @@
 |Выпускники PM базово утверждают дизайн от выпускников Дизайнеров| | |
 |Ментор Front ревью (4 раза в мес.) и Ментор Back ревью (4 раза в мес.)|Еженедельно| |
 |***Полезняшки***|
-|-|-|-|
+|все команды Акселератора Яндекс Практикума задают вопросы менторам в соответствующей вкладке файла|[https://docs.google.com/spreadsheets/d/1rjGn52ybOTHfXT-fIMrqVh15jAvlDWtMxtCul97X16o/edit#gid=0](https://docs.google.com/spreadsheets/d/1rjGn52ybOTHfXT-fIMrqVh15jAvlDWtMxtCul97X16o/edit#gid=0)|
 |-|-|-|
 |-|-|-|
 |-|-|-|
