@@ -77,6 +77,7 @@
 |Гайды|[https://disk.yandex.ru/d/DA710o6FGz4R9w](https://disk.yandex.ru/d/DA710o6FGz4R9w)||
 |Общий организационный документ|[https://docs.google.com/spreadsheets/d/1w3-ehYc5nUn2hHkRE-3uUfrIpiimh3w4RPCNxAX23b0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1w3-ehYc5nUn2hHkRE-3uUfrIpiimh3w4RPCNxAX23b0/edit?usp=sharing)||
 |Канбан доска + репозитории|[https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1](https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1)||
+|Гугл-календарь со всеми проектными активностями|[https://calendar.google.com/calendar/u/0?cid=NzY5YjExMDI4MWU0ZjE2Nzg5N2RiMzZhZjdhNGFlZDY3OWYwNzNjMzE1MzllZDAyY2IzMWJkY2JmYmI1NTIzMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t](https://calendar.google.com/calendar/u/0?cid=NzY5YjExMDI4MWU0ZjE2Nzg5N2RiMzZhZjdhNGFlZDY3OWYwNzNjMzE1MzllZDAyY2IzMWJkY2JmYmI1NTIzMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)| |
 | | | |
 
 ***
