@@ -1,11 +1,143 @@
-### Командные обязанности ПМ-ов
+## Лид-лист:
+|***Группа:***|***Лид:***|***ТГ:***|
+|:-:|:-:|:-:|
+|Системная аналитика|Кристина|[https://t.me/nuvsm](https://t.me/nuvsm)|
+|Дизайн|-|-|
+|Бэкенд|Миша|[https://t.me/aleksentcev](https://t.me/aleksentcev)|
+|Фронтенд|Настя|[https://t.me/sh_nastyaaa](https://t.me/sh_nastyaaa)|
+|QA|Руслан|[https://t.me/RuslanAkhmetov1991](https://t.me/RuslanAkhmetov1991)|
+|Организационное|Костя|[https://t.me/jambion808](https://t.me/jambion808)|
+
+***
+
+## Материалы, выловленные ПМ-ми из топиков подкоманд:
+
+### Дизайн:
+
+|***Название артефакта***|***Ссылка:***|***Доп. Сведения:***|
+|:-:|:-:|:-:|
+|Вайрфреймы «Веб-приложение для вызова эвакуатора»|[https://www.figma.com/file/MHjmhIuqmf4HZ12GmzSF2L/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%B0-%D1%8D%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%82%D0%BE%D1%80%D0%B0?type=design&node-id=311-1579&mode=design](https://www.figma.com/file/MHjmhIuqmf4HZ12GmzSF2L/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%B0-%D1%8D%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%82%D0%BE%D1%80%D0%B0?type=design&node-id=311-1579&mode=design)||
+|Демонстрация прототипов «Веб-приложение для вызова эвакуатора»|[https://www.figma.com/proto/MHjmhIuqmf4HZ12GmzSF2L/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%B0-%D1%8D%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%82%D0%BE%D1%80%D0%B0?page-id=311%3A1579&type=design&node-id=311-1580&viewport=625%2C3399%2C0.44&t=3wAc2AGf9N9D6ITP-1&scaling=min-zoom](https://www.figma.com/proto/MHjmhIuqmf4HZ12GmzSF2L/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%B0-%D1%8D%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%82%D0%BE%D1%80%D0%B0?page-id=311%3A1579&type=design&node-id=311-1580&viewport=625%2C3399%2C0.44&t=3wAc2AGf9N9D6ITP-1&scaling=min-zoom)||
+|Дизайн главной страницы мобильной версии|[https://www.figma.com/proto/MHjmhIuqmf4HZ12GmzSF2L/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%B0-%D1%8D%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%82%D0%BE%D1%80%D0%B0?type=design&node-id=421-834&t=XmGCnhDUjKthQkvN-0&scaling=min-zoom&page-id=137%3A4](https://www.figma.com/proto/MHjmhIuqmf4HZ12GmzSF2L/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%B0-%D1%8D%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%82%D0%BE%D1%80%D0%B0?type=design&node-id=421-834&t=XmGCnhDUjKthQkvN-0&scaling=min-zoom&page-id=137%3A4)||
+| | | |
+
+### Backend:
+
+|***Название артефакта***|***Ссылка:***|***Доп. Сведения:***|
+|:-:|:-:|:-:|
+|Вебинар по настроке CI/CD|[https://disk.yandex.ru/i/VuL1g981BRJ2LA](https://disk.yandex.ru/i/VuL1g981BRJ2LA)|Спикер: Валерий Щепак|
+|Tow-truck-backend|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend)||
+|Дискорд|[https://discord.com/invite/zsCQc3Se](https://discord.com/invite/zsCQc3Se)||
+|API CarTaxi|[https://api.cartaxi.io/doc/](https://api.cartaxi.io/doc/)||
+|Database schema diagram for TTExpress|[https://drawsql.app/teams/coffeecatmetal/diagrams/ttexpress](https://drawsql.app/teams/coffeecatmetal/diagrams/ttexpress)|Draw SQL|
+|Комит от 07.11.2023г.|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/18](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/18)|Добавлены модели с схемы бд - пока есть вопросы к тому как это допилить, ибо выглядит все оч криво. Из новенького: 1. Было создано отдельное приложение Core - оно используется для хранения кастомных файлов/функций/списков/моделей в общем для всего, что используется во всем проекте и довольно не логично хранить это в каком-то определенном приложении. Так что прошу использовать это приложение для ваших кастомных наработок. 2. В новом приложении есть файлик choices.py, где хранятся списки с опциями для полей с выбором. 3. В новом приложении в файле models.py хранятся кастомные модели.|
+| | | |
+
+### Frontend:
+
+|***Название артефакта***|***Ссылка:***|***Доп. Сведения:***|
+|:-:|:-:|:-:|
+|Вебинар по работе с GitHub. 🗣 Спикер: Алексей Мартынов|[https://disk.yandex.ru/d/oE2q4dWzfOY87A](https://disk.yandex.ru/d/oE2q4dWzfOY87A)|Пример настройки: [https://github.com/FenixDeveloper/react-storybook-template](https://github.com/FenixDeveloper/react-storybook-template)|
+|Полезные ссылки при начале проекта:|[https://typicode.github.io/husky/#/](https://typicode.github.io/husky/#/), [https://typicode.github.io/husky/#/](https://typicode.github.io/husky/#/), [https://storybook.js.org/docs/react/get-started/install/](https://storybook.js.org/docs/react/get-started/install/), [http://commitizen.github.io/cz-cli/](http://commitizen.github.io/cz-cli/), [https://www.conventionalcommits.org/en/v1.0.0/](https://www.conventionalcommits.org/en/v1.0.0/)||
+|Ссылка на репозиторий|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend)|Ребят, установила часть зависимостей в проект, установите себе плагин в vscode stylelint если еще не установлен, все задачи из гайда до первого ревью закинула на доску, можете разбирать и отмечать кто что взял [https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/2](https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/2). Пока у нас нет макетов есть еще куча дел) Пишем на Js, файловая структура как в учебном проекте (кроме папки images). Тут будет папка assets, в которой хранятся картинки и шрифты, в vendor их подключаем. При клонировании репы не забываем npm i. Чтобы prettier форматировал вам код автоматически при ctrl + S скину небольшую инструкцию|
+|chore(add files): added structure js, scss #3|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/3](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/3)||
+|Конфа в Дискорде|[https://discord.gg/fBESvMwD](https://discord.gg/fBESvMwD)||
+|Начало работы со StoryBook (Видео)|[https://youtu.be/lUf8qC_xFHo?si=VdltJMf170YuY9ed](https://youtu.be/lUf8qC_xFHo?si=VdltJMf170YuY9ed)||
+|Основы Sass|[https://sass-scss.ru/guide/](https://sass-scss.ru/guide/)|Документация по Sass на русском языке|
+|configured jest with eslint #27|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/27](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/27)||
+|ссылка конкретно на версию 15.4 для Windows|[https://sbp.enterprisedb.com/getfile.jsp?fileid=1258649](https://sbp.enterprisedb.com/getfile.jsp?fileid=1258649)||
+|Обзор Feature-Sliced Design. Подходит ли это мне?|[https://feature-sliced.design/ru/docs/get-started/overview](https://feature-sliced.design/ru/docs/get-started/overview)||
+|API CarTaxi|[https://api.cartaxi.io/doc/](https://api.cartaxi.io/doc/)|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend)|
+| | | |
+
+### QA:
+
+|***Название артефакта***|***Ссылка:***|***Доп. Сведения:***|
+|:-:|:-:|:-:|
+|Вебинар "План тестирования" для QA.|[https://disk.yandex.ru/i/izXJokQjw4Xdog](https://disk.yandex.ru/i/izXJokQjw4Xdog)||
+|Полезные материалы:|[https://habr.com/ru/articles/676922/](https://habr.com/ru/articles/676922/)|🔸Про составление тест-плана: Статья на Хабре|
+||[https://habr.com/ru/companies/true_engineering/articles/428053/](https://habr.com/ru/companies/true_engineering/articles/428053/)|🔸Стратегия тестирования: Статья на Хабре|
+||[https://www.youtube.com/watch?v=E_1Tt8IKTek](https://www.youtube.com/watch?v=E_1Tt8IKTek)|🔸Стратегия тестирования и тест план (видео): короткий ролик на 10 минут|
+||[https://www.youtube.com/watch?v=KH7oPMlAaSM](https://www.youtube.com/watch?v=KH7oPMlAaSM)|ролик на полчаса|
+|# Git для тестировщиков|[https://docs.github.com/ru/get-started/using-git/about-git](https://docs.github.com/ru/get-started/using-git/about-git)|🟪 Документация Git на русском|
+||[https://www.youtube.com/watch?v=Qfo78zqMzVs&list=PLKbJd47KcbjuHU3AhyeOPJ9p_GDB6yGL7&ab_channel=ArtsiomRusauQALife](https://www.youtube.com/watch?v=Qfo78zqMzVs&list=PLKbJd47KcbjuHU3AhyeOPJ9p_GDB6yGL7&ab_channel=ArtsiomRusauQALife)|🟪 Git: видеоуроки|
+||[https://git-scm.com/book/ru/v2](https://git-scm.com/book/ru/v2)|🟪 Справочник по Git|
+|# Swagger|[https://habr.com/ru/articles/733868/](https://habr.com/ru/articles/733868/)|🧩 Статья на Хабре|
+||[https://www.youtube.com/watch?v=aaFDBgPdXw4](https://www.youtube.com/watch?v=aaFDBgPdXw4)|🧩 Видео на три минутки на YouTube|
+||[https://www.youtube.com/watch?v=hPzorok-gI4](https://www.youtube.com/watch?v=hPzorok-gI4)|создание OpenAPI спецификации с нуля в Swagger|
+|API CarTaxi|[https://api.cartaxi.io/doc/](https://api.cartaxi.io/doc/)||
+| ПЛАН ТЕСТИРОВАНИЯ ПРОЕКТА: “TT Express”|[https://docs.google.com/document/d/1hj50PgnCrGQFlVQe8ID_mSbD5q34CvGEKLdsF6vAP68/edit?usp=drive_link](https://docs.google.com/document/d/1hj50PgnCrGQFlVQe8ID_mSbD5q34CvGEKLdsF6vAP68/edit?usp=drive_link)||
+| | | |
+
+### Совместная работа:
+
+|***Название артефакта***|***Ссылка:***|***Доп. Сведения:***|
+|:-:|:-:|:-:|
+|Доска Miro|[https://miro.com/app/board/uXjVNUg0pqE=/](https://miro.com/app/board/uXjVNUg0pqE=/)|пароль:12341234|
+|Гайды|[https://disk.yandex.ru/d/DA710o6FGz4R9w](https://disk.yandex.ru/d/DA710o6FGz4R9w)||
+|Общий организационный документ|[https://docs.google.com/spreadsheets/d/1w3-ehYc5nUn2hHkRE-3uUfrIpiimh3w4RPCNxAX23b0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1w3-ehYc5nUn2hHkRE-3uUfrIpiimh3w4RPCNxAX23b0/edit?usp=sharing)||
+|Канбан доска + репозитории|[https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1](https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1)||
+| | | |
+
+***
+
+## Системная аналитика
+
+### Функциональные требования:
+
+|***1. Вызов эвакуатора:***|***2. Информация о доступных эвакуаторах (не для MVP):***|***3. Обратная связь:***|***4. Отзывы пользователей:***|***5. Удобство процесса***|***6. Интеграция с другими сервисами***|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|У пользователя должна быть возможность оформить заявку на вызов эвакуатора в приложении|Система должна отображать информацию о доступных эвакуаторах в реальном времени|У пользователя должна быть возможность обратной связи с водителем эвакуатора|У пользователя должна быть возможность оставлять отзыв о работе эвакуаторов|У пользователя должна быть возможность оплаты услуги напрямую через приложение(не для MVP)|Интеграция с платежными системами для обработки платежей|
+|У пользователя должна быть возможность указать время, место и причину вызова эвакуатора|Система должна показывать ближайшие эвакуаторы на карте с использованием геолокации|Система должна предоставлять круглосуточную доступность техподдержки|У пользователя должна быть возможность просмотра отзывов других пользователей||Интеграция с картами для отображения местоположения эвакуаторов и маршрута до клиента
+|Система должна определять местоположение пользователя для автоматического заполнения поля "место"|||
+|У пользователя должна быть возможность выбрать тип эвакуатора в зависимости от потребностей и характеристик автомобиля|||
+|Система должна предоставлять пользователю стоимость заказа на этапе оформления заявки|||
+
+### Нефункциональные требования:
+(появятся позже)
+
+|-|-|-|-|-|-|
+|-|-|-|-|-|-|
+|-|-|-|-|-|-|
 
 
+### Системные требования:
+(появятся позже)
+
+|-|-|-|-|-|-|
+|-|-|-|-|-|-|
+|-|-|-|-|-|-|
 
 
+### Интеграционные требования:
+(появятся позже)
 
+|-|-|-|-|-|-|
+|-|-|-|-|-|-|
+|-|-|-|-|-|-|
 
-### Командные обязанности ПМ-ов
+***
+
+## Сроки на проекте (на примере бэкенда):
+|***1 неделя***|***2 неделя***|***3 неделя***|***4 неделя***|
+|:-:|:-:|:-:|:-:|
+|Организационно-планировочная|Каркас проекта Django|Интеграция Backend с Frontend (2 Docker сервиса, написано с Docker Compose и поднимается на сервере)|Онбординг PM (технические вопросы)|
+| |Настроен Ci/CD, упаковка в Docker Compose.| |Работоспособный MVP проект, развернутый на сервере и привязанный к домену 3-го уровня.|
+| |Проект выложен на сервер и работает.| | |
+
+***
+
+## Про Telegram и организацию работы в этом инфополе:
+|***Наименование ТГ-инструментов (чат разбит на темы согласно ролям команды):***|***Назначение ТГ-инструментов:***|***Рекомендации:***|
+|-|-|-|
+|«Общий чат»|для решения глобальных орг. вопросов, а так же вопросов к PMам.|Не забывайте тегать того, кого хотите привлечь для оперативного взаимодействия.|
+|«News»|Чтобы вся важная инфа была в одном месте, и поиск не осложнялся большим кол-вом сообщений.|Ветка для анонсов, опросов, итогов и прочего организаторского, без каких-либо обсуждений.|
+|Опросы и посты-чекапы|Организаторы Мастерской просят отмечаться всякими реакциям и участвовать в опросах.|Это важно для понимания присутствия на вебинарах (кого ожидать), общего хода дел, эмоционального состояния и всяких таких штук.|
+|Тэги|Вводим основные, чтоб искать инфу было удобнее|Например: #вебинар  #лекция  #дизайн  #фронтенд  #бэкенд  #QA  #ментор  #CICD  #GitHub|
+
+***
+
+## Командные обязанности ПМ-ов
 
 |***Что делать:***|***Дедлайн:***|***Ссылка:***|
 |-|-|-|
