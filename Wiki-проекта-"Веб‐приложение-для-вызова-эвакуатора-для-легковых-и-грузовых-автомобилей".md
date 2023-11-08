@@ -19,10 +19,12 @@
 |PM сверяют дизайн с таской и берут в работу прототип|Сразу, когда дизайн завершен| |
 |Выпускники PM базово утверждают дизайн от выпускников Дизайнеров| | |
 |Ментор Front ревью (4 раза в мес.) и Ментор Back ревью (4 раза в мес.)|Еженедельно| |
-|***Полезняшки***|
-|все команды Акселератора Яндекс Практикума задают вопросы менторам в соответствующей вкладке файла|[https://docs.google.com/spreadsheets/d/1rjGn52ybOTHfXT-fIMrqVh15jAvlDWtMxtCul97X16o/edit#gid=0](https://docs.google.com/spreadsheets/d/1rjGn52ybOTHfXT-fIMrqVh15jAvlDWtMxtCul97X16o/edit#gid=0)|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-|-|-|-|
-
+| | | |
+| | | |
+|***Полезняшки***| | |
+| | | |
+|все команды Акселератора Яндекс Практикума задают вопросы менторам в соответствующей вкладке файла| |[https://docs.google.com/spreadsheets/d/1rjGn52ybOTHfXT-fIMrqVh15jAvlDWtMxtCul97X16o/edit#gid=0](https://docs.google.com/spreadsheets/d/1rjGn52ybOTHfXT-fIMrqVh15jAvlDWtMxtCul97X16o/edit#gid=0)|
+|Почта куратора Алексея Цуркан| |alexeytsurkan85@gmail.com|
+|Канбан-доска в GitHub - Краткое руководство по Projects| |[https://docs.github.com/ru/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects](https://docs.github.com/ru/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects)|
+|Как работать с Markdown| |[https://doka.guide/tools/markdown/](https://doka.guide/tools/markdown/), [https://paulradzkov.com/2014/markdown_cheatsheet/ ](https://paulradzkov.com/2014/markdown_cheatsheet/), [https://learn.microsoft.com/ru-ru/contribute/markdown-reference](https://learn.microsoft.com/ru-ru/contribute/markdown-reference)|
+|Видео технического онбординга Маша К| |[https://disk.yandex.lt/i/-AYtrNZRM4Pa4Q](https://disk.yandex.lt/i/-AYtrNZRM4Pa4Q)|
