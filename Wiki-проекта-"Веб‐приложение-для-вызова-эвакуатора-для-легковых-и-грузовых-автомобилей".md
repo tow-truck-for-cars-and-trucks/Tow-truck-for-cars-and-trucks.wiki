@@ -18,6 +18,13 @@
 
 ## Материалы, выловленные ПМ-ми из топиков подкоманд:
 
+### Ревью:
+
+|***Название артефакта***|***Ссылка:***|***Замечания ревьюера:***|
+|:-:|:-:|:-:|
+|Ревью дизайна от 11.11|[https://www.loom.com/share/317312c71618435696dc3e979e26ba30?sid=f7d8fcb3-0606-4c4f-bdc1-e087847c73bb](https://www.loom.com/share/317312c71618435696dc3e979e26ba30?sid=f7d8fcb3-0606-4c4f-bdc1-e087847c73bb)|1.Еще был один момент, о котором я думал, но почему то не сказал — номер телефона в хедере в таче! С одной стороны у нас задача, чтобы пользователи оформляли заявки онлайн. С другой стороны мы фигачим номер горячей линии по середине хедера стики он скролл. Мол, звони) Не было мыслей спрятать куда то телефон и вынести айдентику бренда вместо номера? 2. Что есть юз-кейсы когда нужен именно номер) Мы развиваем диджитал канал — заявку онлайн. Поэтому моя гипотеза, если уберем номер ввиде цифр в хедере, то нарастим CTR в оформление и снизим нагруз на колл центр)|
+| | | |
+
 ### Дизайн:
 
 |***Название артефакта***|***Ссылка:***|***Доп. Сведения:***|
@@ -98,13 +105,6 @@
 |Общий организационный документ|[https://docs.google.com/spreadsheets/d/1w3-ehYc5nUn2hHkRE-3uUfrIpiimh3w4RPCNxAX23b0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1w3-ehYc5nUn2hHkRE-3uUfrIpiimh3w4RPCNxAX23b0/edit?usp=sharing)||
 |Канбан доска + репозитории|[https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1](https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1)||
 |Гугл-календарь со всеми проектными активностями|[https://calendar.google.com/calendar/u/0?cid=NzY5YjExMDI4MWU0ZjE2Nzg5N2RiMzZhZjdhNGFlZDY3OWYwNzNjMzE1MzllZDAyY2IzMWJkY2JmYmI1NTIzMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t](https://calendar.google.com/calendar/u/0?cid=NzY5YjExMDI4MWU0ZjE2Nzg5N2RiMzZhZjdhNGFlZDY3OWYwNzNjMzE1MzllZDAyY2IzMWJkY2JmYmI1NTIzMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)| |
-| | | |
-
-### Ревью:
-
-|***Название артефакта***|***Ссылка:***|***Замечания ревьюера:***|
-|:-:|:-:|:-:|
-|Ревью дизайна от 11.11|[https://www.loom.com/share/317312c71618435696dc3e979e26ba30?sid=f7d8fcb3-0606-4c4f-bdc1-e087847c73bb](https://www.loom.com/share/317312c71618435696dc3e979e26ba30?sid=f7d8fcb3-0606-4c4f-bdc1-e087847c73bb)|1.Еще был один момент, о котором я думал, но почему то не сказал — номер телефона в хедере в таче! С одной стороны у нас задача, чтобы пользователи оформляли заявки онлайн. С другой стороны мы фигачим номер горячей линии по середине хедера стики он скролл. Мол, звони) Не было мыслей спрятать куда то телефон и вынести айдентику бренда вместо номера? 2. Что есть юз-кейсы когда нужен именно номер) Мы развиваем диджитал канал — заявку онлайн. Поэтому моя гипотеза, если уберем номер ввиде цифр в хедере, то нарастим CTR в оформление и снизим нагруз на колл центр)|
 | | | |
 
 ***
@@ -190,3 +190,6 @@
 |Видео технического онбординга Маша К| |[https://disk.yandex.lt/i/-AYtrNZRM4Pa4Q](https://disk.yandex.lt/i/-AYtrNZRM4Pa4Q)|
 |[Базовый синтаксис записи и форматирования](basic-writing-and-formatting-syntax)|[https://docs.github.com/ru/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#supported-color-models](https://docs.github.com/ru/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#supported-color-models)| |
 | | | |
+***
+
+***
