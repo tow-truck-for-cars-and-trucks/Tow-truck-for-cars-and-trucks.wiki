@@ -37,6 +37,7 @@
 |API CarTaxi|[https://api.cartaxi.io/doc/](https://api.cartaxi.io/doc/)||
 |Database schema diagram for TTExpress|[https://drawsql.app/teams/coffeecatmetal/diagrams/ttexpress](https://drawsql.app/teams/coffeecatmetal/diagrams/ttexpress)|Draw SQL|
 |Комит от 07.11.2023г.|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/18](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/18)|Добавлены модели с схемы бд - пока есть вопросы к тому как это допилить, ибо выглядит все оч криво. Из новенького: 1. Было создано отдельное приложение Core - оно используется для хранения кастомных файлов/функций/списков/моделей в общем для всего, что используется во всем проекте и довольно не логично хранить это в каком-то определенном приложении. Так что прошу использовать это приложение для ваших кастомных наработок. 2. В новом приложении есть файлик choices.py, где хранятся списки с опциями для полей с выбором. 3. В новом приложении в файле models.py хранятся кастомные модели.|
+|Наш домен))|[http://ttexpress.acceleratorpracticum.ru](http://ttexpress.acceleratorpracticum.ru)| |
 | | | |
 
 ### Frontend:
@@ -54,7 +55,18 @@
 |ссылка конкретно на версию 15.4 для Windows|[https://sbp.enterprisedb.com/getfile.jsp?fileid=1258649](https://sbp.enterprisedb.com/getfile.jsp?fileid=1258649)||
 |Обзор Feature-Sliced Design. Подходит ли это мне?|[https://feature-sliced.design/ru/docs/get-started/overview](https://feature-sliced.design/ru/docs/get-started/overview)||
 |API CarTaxi|[https://api.cartaxi.io/doc/](https://api.cartaxi.io/doc/)|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend)|
-| | | |
+|feature-sliced/documentation|[https://github.com/feature-sliced/documentation/tree/master/src/app](https://github.com/feature-sliced/documentation/tree/master/src/app)|Структура shared/ui/icons, где в это все вложена assets|
+|e-commerce-kts|[https://github.com/ruslan4432013/e-commerce-kts/tree/main/src](https://github.com/ruslan4432013/e-commerce-kts/tree/main/src)|тут тоже вложена... но уже в src, а не в арр|
+|moneyflow/assets|[https://github.com/moneyflow-dev/moneyflow/tree/main/assets](https://github.com/moneyflow-dev/moneyflow/tree/main/assets)|тут отдельно|
+|Feature/UI kit #30|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/30](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/30)| |
+|Feature/UI kit #31|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/31](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/31)| |
+|fix: fixed stylelint errors #32|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/32](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/32)| |
+|feat: add routes to app + create new pages for routes #33|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/33](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/33)| |
+|feat: tariff have been added #34|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/34](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/34)| |
+|Footer/header #35|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/35](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/35)| |
+|first sprint iteration #36|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/36](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/36)| |
+|feat: added comment component #37|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/37](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/37)| |
+||| |
 
 ### QA:
 
