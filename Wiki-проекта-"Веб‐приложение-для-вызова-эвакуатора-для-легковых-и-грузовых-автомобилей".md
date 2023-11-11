@@ -66,6 +66,7 @@
 |Footer/header #35|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/35](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/35)| |
 |first sprint iteration #36|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/36](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/36)| |
 |feat: added comment component #37|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/37](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/37)| |
+|Feature/UI kit inputs #38|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/38/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/38/files)|Инпуты готовы. @stvyhungry немного подправила твои стили в компоненте comment, посмотри на будущее|
 ||| |
 
 ### QA:
