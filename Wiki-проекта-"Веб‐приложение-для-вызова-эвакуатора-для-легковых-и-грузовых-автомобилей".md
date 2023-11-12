@@ -76,6 +76,11 @@
 |feat: added comment component #37|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/37](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/37)| |
 |Feature/UI kit inputs #38|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/38/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/38/files)|Инпуты готовы. @stvyhungry немного подправила твои стили в компоненте comment, посмотри на будущее|
 |EsLint rule for label|[https://stackoverflow.com/questions/54446655/eslint-rule-for-label](https://stackoverflow.com/questions/54446655/eslint-rule-for-label)| |
+|react-yandex-maps|[https://www.npmjs.com/package/react-yandex-maps/v/2.1.3?activeTab=readme](https://www.npmjs.com/package/react-yandex-maps/v/2.1.3?activeTab=readme)| |
+|[How to build a route on yandex maps in react via react-yandex-maps](https://stackoverflow.com/questions/64157062/how-to-build-a-route-on-yandex-maps-in-react-via-react-yandex-maps)|[https://stackoverflow.com/questions/64157062/how-to-build-a-route-on-yandex-maps-in-react-via-react-yandex-maps](https://stackoverflow.com/questions/64157062/how-to-build-a-route-on-yandex-maps-in-react-via-react-yandex-maps)| |
+|Длинные опросы|[https://learn.javascript.ru/long-polling](https://learn.javascript.ru/long-polling)| |
+|Placemark|[https://gribnoysup.github.io/react-yandex-maps/#/sandbox/geoobjects/placemark](https://gribnoysup.github.io/react-yandex-maps/#/sandbox/geoobjects/placemark)| |
+| | | |
 | | | |
 
 ### QA:
