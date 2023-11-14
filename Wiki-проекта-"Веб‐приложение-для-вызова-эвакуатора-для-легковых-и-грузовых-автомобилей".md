@@ -83,6 +83,7 @@
 |Длинные опросы|[https://learn.javascript.ru/long-polling](https://learn.javascript.ru/long-polling)| |
 |Placemark|[https://gribnoysup.github.io/react-yandex-maps/#/sandbox/geoobjects/placemark](https://gribnoysup.github.io/react-yandex-maps/#/sandbox/geoobjects/placemark)| |
 |fix: Delete .env #40|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/40](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/40)| |
+|docs: added params to comment component & change the app's title #41|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/41/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/41/files)|запушил: вроде бы добавил доки к Comment компоненту и изменил название приложения.|
 | | | |
 
 ### QA:
