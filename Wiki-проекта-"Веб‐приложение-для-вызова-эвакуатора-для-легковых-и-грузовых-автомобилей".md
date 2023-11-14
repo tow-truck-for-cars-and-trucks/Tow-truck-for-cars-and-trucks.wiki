@@ -46,6 +46,8 @@
 |Database schema diagram for TTExpress|[https://drawsql.app/teams/coffeecatmetal/diagrams/ttexpress](https://drawsql.app/teams/coffeecatmetal/diagrams/ttexpress)|Draw SQL|
 |Комит от 07.11.2023г.|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/18](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/18)|Добавлены модели с схемы бд - пока есть вопросы к тому как это допилить, ибо выглядит все оч криво. Из новенького: 1. Было создано отдельное приложение Core - оно используется для хранения кастомных файлов/функций/списков/моделей в общем для всего, что используется во всем проекте и довольно не логично хранить это в каком-то определенном приложении. Так что прошу использовать это приложение для ваших кастомных наработок. 2. В новом приложении есть файлик choices.py, где хранятся списки с опциями для полей с выбором. 3. В новом приложении в файле models.py хранятся кастомные модели.|
 |Наш домен))|[http://ttexpress.acceleratorpracticum.ru](http://ttexpress.acceleratorpracticum.ru)| |
+|Dartanyun/models v2 #30|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/30](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/30)|Новая версия моделей. По сути тут небольшие правки для более приятной работы с моделями в админ панели. Из самого главного - автоматический расчет стоимости заказа, нужно лишь выбрать его опции при создании. После сохранения стоимость заказа сама рассчитается и будет видна, как в самой карточке записи, так и будет видна в отдельном поле при просмотре всех записей модели.|
+|Dartanyun/test data #31|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/31](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/31)|Добавил возможность загрузки тестовых данных в бд. Подразумевается, что это нужно делать на голую бд, так как в случае наличия дублей в записях определенной модели не будет создана ни одна запись из тестовых данных. Все из-за метода bulk_create который создает данные одним запросом и соответственно сыпется также от единой ошибки.|
 | | | |
 
 ### Frontend:
@@ -80,7 +82,7 @@
 |[How to build a route on yandex maps in react via react-yandex-maps](https://stackoverflow.com/questions/64157062/how-to-build-a-route-on-yandex-maps-in-react-via-react-yandex-maps)|[https://stackoverflow.com/questions/64157062/how-to-build-a-route-on-yandex-maps-in-react-via-react-yandex-maps](https://stackoverflow.com/questions/64157062/how-to-build-a-route-on-yandex-maps-in-react-via-react-yandex-maps)| |
 |Длинные опросы|[https://learn.javascript.ru/long-polling](https://learn.javascript.ru/long-polling)| |
 |Placemark|[https://gribnoysup.github.io/react-yandex-maps/#/sandbox/geoobjects/placemark](https://gribnoysup.github.io/react-yandex-maps/#/sandbox/geoobjects/placemark)| |
-| | | |
+|fix: Delete .env #40|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/40](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/40)| |
 | | | |
 
 ### QA:
