@@ -48,6 +48,8 @@
 |Наш домен))|[http://ttexpress.acceleratorpracticum.ru](http://ttexpress.acceleratorpracticum.ru)| |
 |Dartanyun/models v2 #30|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/30](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/30)|Новая версия моделей. По сути тут небольшие правки для более приятной работы с моделями в админ панели. Из самого главного - автоматический расчет стоимости заказа, нужно лишь выбрать его опции при создании. После сохранения стоимость заказа сама рассчитается и будет видна, как в самой карточке записи, так и будет видна в отдельном поле при просмотре всех записей модели.|
 |Dartanyun/test data #31|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/31](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/31)|Добавил возможность загрузки тестовых данных в бд. Подразумевается, что это нужно делать на голую бд, так как в случае наличия дублей в записях определенной модели не будет создана ни одна запись из тестовых данных. Все из-за метода bulk_create который создает данные одним запросом и соответственно сыпется также от единой ошибки.|
+|django-phone-login|[django-phone-login](https://github.com/wejhink/django-phone-login)||
+|django-phone-verify 3.0.0|[https://pypi.org/project/django-phone-verify/](https://pypi.org/project/django-phone-verify/)| |
 | | | |
 
 ### Frontend:
@@ -85,6 +87,12 @@
 |fix: Delete .env #40|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/40](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/40)| |
 |docs: added params to comment component & change the app's title #41|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/41/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/41/files)|запушил: вроде бы добавил доки к Comment компоненту и изменил название приложения.|
 |feat: accordion have been added, empty folders deleted #42|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/42](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/42)| |
+|feat: accordion have been added, empty folders deleted #42|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/42](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/42)| |
+|Tow-track-frontend|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend)|Вот наша репа, в readme есть краткая инструкция по установке (в принципе классический CRA), плюс там же ссылки на макеты, в проектах(тоже в гите) есть канбан доска с фронтом, текущие задачи можешь посмотреть там. Еще в закрепленных  сообщениях в этом чате есть гайд для фронтов, с ним тоже советую ознакомиться. Возможно из нового для тебя будет - работа по структуре FSD и storybook, если надо скину ссылки на оф документацию. И еще, если не сложно, можешь сюда написать свой ник в гитхабе - добавлю тебя в команду фронтов в репе. Если остались вопросы - задавай, ответим)|
+|How to disable button according to input length by using React useState?|[https://errorsfixing.com/how-to-disable-button-according-to-input-length-by-using-react-usestate/](https://errorsfixing.com/how-to-disable-button-according-to-input-length-by-using-react-usestate/)|можешь здесь посмотреть, ситуация схожая. макет конечно не совсем точно передает дефолтное значение, изначально кнопка + не должна быть задизейблена|
+|Feature/banner #45|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/45](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/45)|добавлены блок контакты и баннер, апрувните плиз|
+|feat: feedback-block have been added #46|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/46](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/46)|блок с отзывами готов, добавила там промис и сделала временный json. свои компоненты я вынесла из папки ui и сделала структуру shared/компонент/ui. ваши не трогала, чтобы конфликты потом не ловить, думаю вы сами сможете их переложить)|
+| | | |
 | | | |
 
 ### QA:
@@ -104,6 +112,7 @@
 ||[https://www.youtube.com/watch?v=hPzorok-gI4](https://www.youtube.com/watch?v=hPzorok-gI4)|создание OpenAPI спецификации с нуля в Swagger|
 |API CarTaxi|[https://api.cartaxi.io/doc/](https://api.cartaxi.io/doc/)||
 | ПЛАН ТЕСТИРОВАНИЯ ПРОЕКТА: “TT Express”|[https://docs.google.com/document/d/1hj50PgnCrGQFlVQe8ID_mSbD5q34CvGEKLdsF6vAP68/edit?usp=drive_link](https://docs.google.com/document/d/1hj50PgnCrGQFlVQe8ID_mSbD5q34CvGEKLdsF6vAP68/edit?usp=drive_link)||
+|TTE мапка|[https://drive.google.com/file/d/1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh/view](https://drive.google.com/file/d/1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh/view)| |
 | | | |
 
 ### Совместная работа:
