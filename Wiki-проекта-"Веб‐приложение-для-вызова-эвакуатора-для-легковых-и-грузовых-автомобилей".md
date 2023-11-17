@@ -24,6 +24,7 @@
 |:-:|:-:|:-:|
 |Ревью дизайна от 11.11, 1 месяц, 2 неделя|[https://www.loom.com/share/317312c71618435696dc3e979e26ba30?sid=f7d8fcb3-0606-4c4f-bdc1-e087847c73bb](https://www.loom.com/share/317312c71618435696dc3e979e26ba30?sid=f7d8fcb3-0606-4c4f-bdc1-e087847c73bb)|1.Еще был один момент, о котором я думал, но почему то не сказал — номер телефона в хедере в таче! С одной стороны у нас задача, чтобы пользователи оформляли заявки онлайн. С другой стороны мы фигачим номер горячей линии по середине хедера стики он скролл. Мол, звони) Не было мыслей спрятать куда то телефон и вынести айдентику бренда вместо номера? 2. Что есть юз-кейсы когда нужен именно номер) Мы развиваем диджитал канал — заявку онлайн. Поэтому моя гипотеза, если уберем номер ввиде цифр в хедере, то нарастим CTR в оформление и снизим нагруз на колл центр)|
 |Ревью Front от 12.11, 1 месяц, 2 неделя|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/36](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/36)| |
+|Ревью Front от 17.11, 1 месяц, 3 неделя|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/57](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/57)|second review iteration #57|
 | | | |
 
 ### Дизайн:
@@ -92,8 +93,39 @@
 |How to disable button according to input length by using React useState?|[https://errorsfixing.com/how-to-disable-button-according-to-input-length-by-using-react-usestate/](https://errorsfixing.com/how-to-disable-button-according-to-input-length-by-using-react-usestate/)|можешь здесь посмотреть, ситуация схожая. макет конечно не совсем точно передает дефолтное значение, изначально кнопка + не должна быть задизейблена|
 |Feature/banner #45|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/45](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/45)|добавлены блок контакты и баннер, апрувните плиз|
 |feat: feedback-block have been added #46|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/46](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/46)|блок с отзывами готов, добавила там промис и сделала временный json. свои компоненты я вынесла из папки ui и сделала структуру shared/компонент/ui. ваши не трогала, чтобы конфликты потом не ловить, думаю вы сами сможете их переложить)|
-| | | |
-| | | |
+|Storybook Addon React Router v6|[https://storybook.js.org/addons/storybook-addon-react-router-v6](https://storybook.js.org/addons/storybook-addon-react-router-v6)| |
+|https://storybook.js.org/addons/storybook-addon-react-router-v6|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/47](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/47)| |
+|chore(add ui): add ui checkbox #44|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/44](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/44)| |
+|Feature/header menu #49|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/49/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/49/files)| |
+|feat: order page have been added #50|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/50](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/50)|страница с подтверждением заказа готова, осталось только добавить туда блок с ответами на вопросы и попап с комментарием|
+|Feat/add quest #51|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/51](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/51)| |
+|Chore/gh pages deploy #52|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/52](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/52)| |
+|feat: add quest to oreder #53|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/53](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/53)| |
+|fix: fix stylelint errors #54|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/54](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/54)| |
+|Feature/header menu #55|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/55/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/55/files)|установил еще раз storybook addon router  - вроде получилось. Пришлось Настины MemoryRouter закоментить, так как аддон ругался, и он работает на все истории. Вроде ничего не поломал из того что работало. Обращаю внимание, если сольем с девом - npm i нужно будет.|
+|fix: stylelint errors fixed #56|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/56](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/56)|замержила пул реквест Андрея, пофиксила линт, не забывайте делать npm run stylelint плиз, новую версию сторибука задеплоила, менюшка там правда все-равно наверх улетает  + она вроде контейнера🥲 фон убрала, потому что тогда затирается фон самого приложения, надо будет включить потом вообще нейтральный какой-то|
+|line-height. Управляем расстоянием между строками текста.|[https://doka.guide/css/line-height/](https://doka.guide/css/line-height/)|если тебя сильно смущают % пиши через точку. тип вместо 125% пиши 1.25. так будет правильнее, а  комментарии убери, они тебе не помогут, если нужно будет что-то исправлять|
+|fix: remove react router addon, fix broken storybook inputs #58|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/58/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/58/files)| |
+|Fix/fix review #59|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/59](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/59)| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
 
 ### QA:
 
