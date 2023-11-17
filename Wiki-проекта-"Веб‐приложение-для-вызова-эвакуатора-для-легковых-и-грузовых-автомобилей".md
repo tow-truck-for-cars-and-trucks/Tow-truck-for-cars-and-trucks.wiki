@@ -51,7 +51,16 @@
 |Dartanyun/test data #31|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/31](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/31)|Добавил возможность загрузки тестовых данных в бд. Подразумевается, что это нужно делать на голую бд, так как в случае наличия дублей в записях определенной модели не будет создана ни одна запись из тестовых данных. Все из-за метода bulk_create который создает данные одним запросом и соответственно сыпется также от единой ошибки.|
 |django-phone-login|[django-phone-login](https://github.com/wejhink/django-phone-login)||
 |django-phone-verify 3.0.0|[https://pypi.org/project/django-phone-verify/](https://pypi.org/project/django-phone-verify/)| |
-| | | |
+|django have the ability to login with phone or email|[https://stackoverflow.com/questions/48303066/django-have-the-ability-to-login-with-phone-or-email](https://stackoverflow.com/questions/48303066/django-have-the-ability-to-login-with-phone-or-email)| |
+|textbelt|[https://github.com/typpo/textbelt](https://github.com/typpo/textbelt)|И собственно подтверждение, возможен урезанный функционал, вроде бесплатно|
+|Dartanyun/tow truck avg score+api #41|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/41](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/41)|В модель TowTruck было добавлено поле отображающее среднюю оценку водителя. Эти данные не хранятся в бд, так как при создании новой связанной записи придется пересчитывать значение, что на мой взгляд, повышает нагрузку на бд. Данные по средней оценке отображаются как в админке, так и при запросах к эндпоинту через апи. Был создан валидатор гос номеров. При создании записи эвакуатора не удастся её создать если номер не соответствует гос. формату А123АА11. Номер региона поддерживается как в двух-, так и в трехзначном формате. Также были обновлены тестовые данные с функцией.|
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
+||| |
 
 ### Frontend:
 
@@ -111,21 +120,6 @@
 ||| |
 ||| |
 ||| |
-||| |
-||| |
-||| |
-||| |
-||| |
-||| |
-||| |
-||| |
-||| |
-||| |
-||| |
-||| |
-||| |
-||| |
-||| |
 
 ### QA:
 
@@ -145,7 +139,11 @@
 |API CarTaxi|[https://api.cartaxi.io/doc/](https://api.cartaxi.io/doc/)||
 | ПЛАН ТЕСТИРОВАНИЯ ПРОЕКТА: “TT Express”|[https://docs.google.com/document/d/1hj50PgnCrGQFlVQe8ID_mSbD5q34CvGEKLdsF6vAP68/edit?usp=drive_link](https://docs.google.com/document/d/1hj50PgnCrGQFlVQe8ID_mSbD5q34CvGEKLdsF6vAP68/edit?usp=drive_link)||
 |TTE мапка|[https://drive.google.com/file/d/1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh/view](https://drive.google.com/file/d/1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh/view)| |
-| | | |
+||[https://app.diagrams.net/#G1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh](https://app.diagrams.net/#G1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh)| |
+||| |
+||| |
+||| |
+||| |
 
 ### Совместная работа:
 
