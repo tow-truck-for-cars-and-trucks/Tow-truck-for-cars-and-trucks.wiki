@@ -116,7 +116,7 @@
 |line-height. Управляем расстоянием между строками текста.|[https://doka.guide/css/line-height/](https://doka.guide/css/line-height/)|если тебя сильно смущают % пиши через точку. тип вместо 125% пиши 1.25. так будет правильнее, а  комментарии убери, они тебе не помогут, если нужно будет что-то исправлять|
 |fix: remove react router addon, fix broken storybook inputs #58|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/58/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/58/files)| |
 |Fix/fix review #59|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/59](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/59)| |
-||| |
+|refactor: refactor/questions docsjs + scss #62|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/62](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/62)| |
 ||| |
 ||| |
 ||| |
