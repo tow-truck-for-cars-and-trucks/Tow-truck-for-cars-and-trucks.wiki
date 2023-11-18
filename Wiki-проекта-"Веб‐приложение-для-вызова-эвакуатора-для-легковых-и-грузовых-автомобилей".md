@@ -54,9 +54,9 @@
 |django have the ability to login with phone or email|[https://stackoverflow.com/questions/48303066/django-have-the-ability-to-login-with-phone-or-email](https://stackoverflow.com/questions/48303066/django-have-the-ability-to-login-with-phone-or-email)| |
 |textbelt|[https://github.com/typpo/textbelt](https://github.com/typpo/textbelt)|И собственно подтверждение, возможен урезанный функционал, вроде бесплатно|
 |Dartanyun/tow truck avg score+api #41|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/41](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/41)|В модель TowTruck было добавлено поле отображающее среднюю оценку водителя. Эти данные не хранятся в бд, так как при создании новой связанной записи придется пересчитывать значение, что на мой взгляд, повышает нагрузку на бд. Данные по средней оценке отображаются как в админке, так и при запросах к эндпоинту через апи. Был создан валидатор гос номеров. При создании записи эвакуатора не удастся её создать если номер не соответствует гос. формату А123АА11. Номер региона поддерживается как в двух-, так и в трехзначном формате. Также были обновлены тестовые данные с функцией.|
-||| |
-||| |
-||| |
+|fix CreateOrderSerializer #42|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/42](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/42)|Убрал дублирование в теле запроса. В модели заказа ко всем связям FK добавил models.SET_NULL что бы при удалении кого либо данные о заказах оставались в бд. Предполагаю что у нас ошибка в проектировании бд из за того что ордер и прайс ссылаются друг на друга мы не можем создать их вместе приходиться выбирать. Из за это не получается реализовать загрузку в бд и дополнительные сложности в разработке. Добавил возможность автоматического добавления эвакуатора со статусом is_active=True. Причесал немного код|
+|Серваки|[API Documentation for TowTruckExpress](http://ttexpress.acceleratorpracticum.ru/swagger/)|[API Documentation for TowTruckExpress (v1)](http://ttexpress.acceleratorpracticum.ru/redoc/)|
+|Feature/success order #63|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/63/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/63/files)| |
 ||| |
 ||| |
 ||| |
