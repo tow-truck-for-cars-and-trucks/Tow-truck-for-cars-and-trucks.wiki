@@ -25,7 +25,18 @@
 |Ревью дизайна от 11.11, 1 месяц, 2 неделя|[https://www.loom.com/share/317312c71618435696dc3e979e26ba30?sid=f7d8fcb3-0606-4c4f-bdc1-e087847c73bb](https://www.loom.com/share/317312c71618435696dc3e979e26ba30?sid=f7d8fcb3-0606-4c4f-bdc1-e087847c73bb)|1.Еще был один момент, о котором я думал, но почему то не сказал — номер телефона в хедере в таче! С одной стороны у нас задача, чтобы пользователи оформляли заявки онлайн. С другой стороны мы фигачим номер горячей линии по середине хедера стики он скролл. Мол, звони) Не было мыслей спрятать куда то телефон и вынести айдентику бренда вместо номера? 2. Что есть юз-кейсы когда нужен именно номер) Мы развиваем диджитал канал — заявку онлайн. Поэтому моя гипотеза, если уберем номер ввиде цифр в хедере, то нарастим CTR в оформление и снизим нагруз на колл центр)|
 |Ревью Front от 12.11, 1 месяц, 2 неделя|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/36](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/36)| |
 |Ревью Front от 17.11, 1 месяц, 3 неделя|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/57](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/57)|second review iteration #57|
-| | | |
+|Ревью Design от 18.11, 1 месяц, 3 неделя|[https://www.loom.com/share/b785cfa0e0fd4245a553d223c41c4f30?sid=6833a16a-e8a4-465c-a618-7ccaf065fbbf](https://www.loom.com/share/b785cfa0e0fd4245a553d223c41c4f30?sid=6833a16a-e8a4-465c-a618-7ccaf065fbbf)| |
+||| |
+||| |
+
+### Аналитика:
+
+|***Название артефакта***|***Ссылка:***|***Замечания ревьюера:***|
+|:-:|:-:|:-:|
+|Диаграмма последовательности|[https://disk.yandex.com.am/d/YHBMSTrOGwawqw/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.drawio.png](https://disk.yandex.com.am/d/YHBMSTrOGwawqw/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.drawio.png)| |
+|Спецификация требований|[https://docviewer.yandex.com.am/view/0/?*=ZJGpB%2BGrfym9Lo1QBYCP7stGeUF7InVybCI6InlhLWRpc2stcHVibGljOi8vOTZPaWdhRkZzczd5NjFpd1FaTlhXTDJ2REhJRUhlMUhlQVZDUDNxaXp1S0FwRUJ5RW8wVi9LYTVkMUJncExOZnEvSjZicG1SeU9Kb25UM1ZvWG5EYWc9PTov0KHQv9C10YbQuNGE0LjQutCw0YbQuNGPINGC0YDQtdCx0L7QstCw0L3QuNC5IFRUIEV4cHJlc3MuZG9jeCIsInRpdGxlIjoi0KHQv9C10YbQuNGE0LjQutCw0YbQuNGPINGC0YDQtdCx0L7QstCw0L3QuNC5IFRUIEV4cHJlc3MuZG9jeCIsIm5vaWZyYW1lIjpmYWxzZSwidWlkIjoiMCIsInRzIjoxNzAwMzkwOTQ1MDI2LCJ5dSI6Ijk2Nzk4MDcxODE2Nzg5ODM2OTMifQ%3D%3D](https://docviewer.yandex.com.am/view/0/?*=ZJGpB%2BGrfym9Lo1QBYCP7stGeUF7InVybCI6InlhLWRpc2stcHVibGljOi8vOTZPaWdhRkZzczd5NjFpd1FaTlhXTDJ2REhJRUhlMUhlQVZDUDNxaXp1S0FwRUJ5RW8wVi9LYTVkMUJncExOZnEvSjZicG1SeU9Kb25UM1ZvWG5EYWc9PTov0KHQv9C10YbQuNGE0LjQutCw0YbQuNGPINGC0YDQtdCx0L7QstCw0L3QuNC5IFRUIEV4cHJlc3MuZG9jeCIsInRpdGxlIjoi0KHQv9C10YbQuNGE0LjQutCw0YbQuNGPINGC0YDQtdCx0L7QstCw0L3QuNC5IFRUIEV4cHJlc3MuZG9jeCIsIm5vaWZyYW1lIjpmYWxzZSwidWlkIjoiMCIsInRzIjoxNzAwMzkwOTQ1MDI2LCJ5dSI6Ijk2Nzk4MDcxODE2Nzg5ODM2OTMifQ%3D%3D)| |
+|User Story Map (miro)|[https://miro.com/app/board/uXjVNSv5vlY=/?share_link_id=127809606801](https://miro.com/app/board/uXjVNSv5vlY=/?share_link_id=127809606801)| |
+||| |
 
 ### Дизайн:
 
@@ -57,7 +68,7 @@
 |fix CreateOrderSerializer #42|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/42](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/42)|Убрал дублирование в теле запроса. В модели заказа ко всем связям FK добавил models.SET_NULL что бы при удалении кого либо данные о заказах оставались в бд. Предполагаю что у нас ошибка в проектировании бд из за того что ордер и прайс ссылаются друг на друга мы не можем создать их вместе приходиться выбирать. Из за это не получается реализовать загрузку в бд и дополнительные сложности в разработке. Добавил возможность автоматического добавления эвакуатора со статусом is_active=True. Причесал немного код|
 |Серваки|[API Documentation for TowTruckExpress](http://ttexpress.acceleratorpracticum.ru/swagger/)|[API Documentation for TowTruckExpress (v1)](http://ttexpress.acceleratorpracticum.ru/redoc/)|
 |Feature/success order #63|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/63/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/63/files)| |
-||| |
+|Настройка CORS в Nginx|[https://evilinside.ru/nastrojka-cors-v-nginx/](https://evilinside.ru/nastrojka-cors-v-nginx/)| |
 ||| |
 ||| |
 ||| |
