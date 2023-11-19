@@ -131,8 +131,9 @@
 |refactor: refactor/questions docsjs + scss #62|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/62](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/62)| |
 |Feature/success order #63|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/63](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/63)| |
 |Fix/fonts fix #65|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/65](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/65)|пофиксила шрифты и удалила их из компонентов, нерабочие чипсы тоже пофиксила, теперь они становятся активными при нажатии, инпуты тоже пофиксила, а то у них один value на двоих был|
-||| |
-||| |
+|Наша структура файлов|[https://feature-sliced.design/ru/examples](https://feature-sliced.design/ru/examples)| |
+|репа фронта, в ридми как запускать и ссылки на действующий сторибук, ui-kit и макет|[https://storybook.js.org/](https://storybook.js.org/)| |
+|место, где мы собираем компоненты, пока для себя, но в будущем для тестеров и дизайн-ревью|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend)| |
 ||| |
 
 ### QA:
