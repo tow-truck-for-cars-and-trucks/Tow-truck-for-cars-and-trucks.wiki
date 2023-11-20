@@ -265,4 +265,9 @@
 |Видео технического онбординга Маша К| |[https://disk.yandex.lt/i/-AYtrNZRM4Pa4Q](https://disk.yandex.lt/i/-AYtrNZRM4Pa4Q)|
 |[Базовый синтаксис записи и форматирования](basic-writing-and-formatting-syntax)|[https://docs.github.com/ru/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#supported-color-models](https://docs.github.com/ru/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#supported-color-models)| |
 | | | |
+
 ***
+***
+***
+|Составитель - [PM Артём Вавилов](https://t.me/vawillove)|
+|-|
