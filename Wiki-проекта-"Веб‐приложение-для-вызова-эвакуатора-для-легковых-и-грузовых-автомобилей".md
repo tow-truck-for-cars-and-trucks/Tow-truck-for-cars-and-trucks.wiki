@@ -70,7 +70,7 @@
 |Серваки|[API Documentation for TowTruckExpress](http://ttexpress.acceleratorpracticum.ru/swagger/)|[API Documentation for TowTruckExpress (v1)](http://ttexpress.acceleratorpracticum.ru/redoc/)|
 |Feature/success order #63|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/63/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/63/files)| |
 |Настройка CORS в Nginx|[https://evilinside.ru/nastrojka-cors-v-nginx/](https://evilinside.ru/nastrojka-cors-v-nginx/)| |
-||| |
+|Dartanyun/review2 fixes #43|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/43](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/43)| Исправлены замечания по второму ревью, теперь для заполнения тестовыми данными бд используются фикстуры. Для заполнения данных нужно совершить миграции и прописать команду: _python manage.py loaddata */fixtures/*.json_|
 ||| |
 ||| |
 
@@ -134,6 +134,9 @@
 |Наша структура файлов|[https://feature-sliced.design/ru/examples](https://feature-sliced.design/ru/examples)| |
 |репа фронта, в ридми как запускать и ссылки на действующий сторибук, ui-kit и макет|[https://storybook.js.org/](https://storybook.js.org/)| |
 |место, где мы собираем компоненты, пока для себя, но в будущем для тестеров и дизайн-ревью|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend)| |
+|feat: auth page and checkbox component has been added #66|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/66](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/66)|авторизация готова, @iwtar84 добавила чекбокс, там пропсами передается размер иконок  и с правой стороны или левой будет текст, а вот текст нужно верстать отдельным компонентом, потому что у меня в компоненте текст с ссылкой используется, поэтому просто пропс не получилось прокинуть|
+|feat: add my order: active and complet #67|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/67](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/67)|Добавил страницы активных и старых заказов|
+|fix: toggle-button fixed #69|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/69](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/69)|небольшой пул реквест на toggle button, на него ругалась регулярка и стайллинт, а мне надо было сторибук обновить (работают ли стили хз, скорее всего нет, не проверяла)|
 ||| |
 
 ### QA:
