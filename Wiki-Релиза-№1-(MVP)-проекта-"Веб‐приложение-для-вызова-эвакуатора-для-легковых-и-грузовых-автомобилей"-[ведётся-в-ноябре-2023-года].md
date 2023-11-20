@@ -145,6 +145,9 @@
 |feat: auth page and checkbox component has been added #66|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/66](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/66)|авторизация готова, @iwtar84 добавила чекбокс, там пропсами передается размер иконок  и с правой стороны или левой будет текст, а вот текст нужно верстать отдельным компонентом, потому что у меня в компоненте текст с ссылкой используется, поэтому просто пропс не получилось прокинуть|
 |feat: add my order: active and complet #67|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/67](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/67)|Добавил страницы активных и старых заказов|
 |fix: toggle-button fixed #69|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/69](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/69)|небольшой пул реквест на toggle button, на него ругалась регулярка и стайллинт, а мне надо было сторибук обновить (работают ли стили хз, скорее всего нет, не проверяла)|
+|API: подсказки по адресам|[https://dadata.ru/api/suggest/address/#pricing](https://dadata.ru/api/suggest/address/#pricing)это тоже сюда скину, чтобы не потерять (апишка с подсказкой адреса на будущее)|
+||| |
+||| |
 ||| |
 
 ### QA:
