@@ -258,5 +258,3 @@
 |[Базовый синтаксис записи и форматирования](basic-writing-and-formatting-syntax)|[https://docs.github.com/ru/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#supported-color-models](https://docs.github.com/ru/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#supported-color-models)| |
 | | | |
 ***
-
-***
