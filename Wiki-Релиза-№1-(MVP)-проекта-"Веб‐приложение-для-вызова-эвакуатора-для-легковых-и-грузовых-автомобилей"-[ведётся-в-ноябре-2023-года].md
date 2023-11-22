@@ -79,6 +79,10 @@
 |Feature/success order #63|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/63/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/63/files)| |
 |Настройка CORS в Nginx|[https://evilinside.ru/nastrojka-cors-v-nginx/](https://evilinside.ru/nastrojka-cors-v-nginx/)| |
 |Dartanyun/review2 fixes #43|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/43](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/43)| Исправлены замечания по второму ревью, теперь для заполнения тестовыми данными бд используются фикстуры. Для заполнения данных нужно совершить миграции и прописать команду: _python manage.py loaddata */fixtures/*.json_|
+|Доработал модель, вью и сериализаторы для отзывов #46|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/46](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/46)| |
+|Fix/towtruck #48|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/48](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/48)|Я немного поменял код и разделил апи юзера и всего остального. Изменения пока в моей ветке fix/towtruck. Пока не работает админка и импорт данных (потому что модельки поменялись немного. Есть два варианта. 1 я мержу в девелоп свою ветку  и дальше допиливаем или пока все оставляю в своей а кто может ее стягивает и тестит. Но в идеале сегодня проверить весь апи чтобы работал. Если Андрей сделает статусы для ордера то их также добавить. И залить на серв. ну и пофиксить админку и импорт.|
+|Fix/towtruck #48|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/48](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/48)| |
+||| |
 ||| |
 ||| |
 
@@ -146,6 +150,13 @@
 |feat: add my order: active and complet #67|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/67](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/67)|Добавил страницы активных и старых заказов|
 |fix: toggle-button fixed #69|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/69](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/69)|небольшой пул реквест на toggle button, на него ругалась регулярка и стайллинт, а мне надо было сторибук обновить (работают ли стили хз, скорее всего нет, не проверяла)|
 |API: подсказки по адресам|[https://dadata.ru/api/suggest/address/#pricing](https://dadata.ru/api/suggest/address/#pricing)|это тоже сюда скину, чтобы не потерять (апишка с подсказкой адреса на будущее)|
+|Feature/chips navigation #70|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/70/files#diff-e51ed29725feafb5dac7a07d611c9c4440373d197bdbb6e3526553f846f70e7e](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/70/files#diff-e51ed29725feafb5dac7a07d611c9c4440373d197bdbb6e3526553f846f70e7e)|пул реквест за два дня. я дополнила новым компоненом с чипсами наш проект, он теперь работает по логике радиокнопки, но оставила button, иначе пришлось бы мучаться с формой (возможно как руки дойдут переделаю по-человечески) - теперь нормально должны отрабатывать активные.завершенные заказы и вход/регистрация накидала примерные запросы по сваггеру на фидбеки, один на order|
+|chore: add react-hook-form #71|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/71](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/71)|мини пул реквест с формой|
+|feat: password input has been added, fixed register and auth form #72|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/72](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/72)|пул реквест с версткой на авторизацию и регистрацию. немного поясню за код так сказать. пришлось создать новый компонент для инпута с паролем, так как в обычном реализовать иконки не удалось, слишком много всякого нужно там менять. еще пришлось на инпут и label навесить id, тоже не самая лучшая практика, но иначе когда нажимаешь на плейсхолдер инпут не дает ничего ввести, а так как плейсхолдер кастомный, баг этот иначе не поправить|
+|React Hook Form: Performant, flexible and extensible forms with easy-to-use validation.|[https://react-hook-form.com/](https://react-hook-form.com/)|а еще для ознакомления кидаю ссылочку на react-hook-form. в чем прикол если кратко - это библиотека, которая помогает работать с формой и вообще очень часто и много где требуется на проектах, если вы пишете на реакте. с ней код меньше, пишется полегче, удобно прикручивать валидацию (yup например) и еще благодаря ей будет меньше перерендеринга компонентов (а так как мы пока без редакса это супер актуально). плюс у них хорошая дока, все прям подробно описано и есть примеры и на TS и на JS|
+|Feature/form #73|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/73](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/73)|подготовила форму к отправке, данные сохраняются в localstorage, пока в сабмите console.log, в будущем - отправка на бек. получилось нечто длинное и хотелось бы порефакторить это все, но пока идей нет как это сделать. p.s если честно очень хочется переназвать transports в create-order или что-то вроде того, по логике как будто больше подходит|
+||| |
+||| |
 ||| |
 ||| |
 ||| |
@@ -169,7 +180,7 @@
 | ПЛАН ТЕСТИРОВАНИЯ ПРОЕКТА: “TT Express”|[https://docs.google.com/document/d/1hj50PgnCrGQFlVQe8ID_mSbD5q34CvGEKLdsF6vAP68/edit?usp=drive_link](https://docs.google.com/document/d/1hj50PgnCrGQFlVQe8ID_mSbD5q34CvGEKLdsF6vAP68/edit?usp=drive_link)||
 |TTE мапка|[https://drive.google.com/file/d/1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh/view](https://drive.google.com/file/d/1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh/view)| |
 ||[https://app.diagrams.net/#G1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh](https://app.diagrams.net/#G1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh)| |
-||| |
+|Чек-листы_Интернет магазин мебели|[https://docs.google.com/spreadsheets/d/1E3DobxX0egxSaNLPo1EuObn9l2GUAkGHnr1oeyTbqbw/edit#gid=899462569](https://docs.google.com/spreadsheets/d/1E3DobxX0egxSaNLPo1EuObn9l2GUAkGHnr1oeyTbqbw/edit#gid=899462569)| |
 ||| |
 ||| |
 ||| |
