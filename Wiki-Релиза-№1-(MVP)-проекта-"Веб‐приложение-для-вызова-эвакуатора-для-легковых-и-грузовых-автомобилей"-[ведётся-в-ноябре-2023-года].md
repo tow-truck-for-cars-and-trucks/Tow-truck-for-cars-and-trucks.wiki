@@ -54,7 +54,9 @@
 |Вайрфреймы «Веб-приложение для вызова эвакуатора»|[https://www.figma.com/file/MHjmhIuqmf4HZ12GmzSF2L/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%B0-%D1%8D%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%82%D0%BE%D1%80%D0%B0?type=design&node-id=311-1579&mode=design](https://www.figma.com/file/MHjmhIuqmf4HZ12GmzSF2L/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%B0-%D1%8D%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%82%D0%BE%D1%80%D0%B0?type=design&node-id=311-1579&mode=design)||
 |Демонстрация прототипов «Веб-приложение для вызова эвакуатора»|[https://www.figma.com/proto/MHjmhIuqmf4HZ12GmzSF2L/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%B0-%D1%8D%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%82%D0%BE%D1%80%D0%B0?page-id=311%3A1579&type=design&node-id=311-1580&viewport=625%2C3399%2C0.44&t=3wAc2AGf9N9D6ITP-1&scaling=min-zoom](https://www.figma.com/proto/MHjmhIuqmf4HZ12GmzSF2L/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%B0-%D1%8D%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%82%D0%BE%D1%80%D0%B0?page-id=311%3A1579&type=design&node-id=311-1580&viewport=625%2C3399%2C0.44&t=3wAc2AGf9N9D6ITP-1&scaling=min-zoom)||
 |Дизайн главной страницы мобильной версии|[https://www.figma.com/proto/MHjmhIuqmf4HZ12GmzSF2L/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%B0-%D1%8D%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%82%D0%BE%D1%80%D0%B0?type=design&node-id=421-834&t=XmGCnhDUjKthQkvN-0&scaling=min-zoom&page-id=137%3A4](https://www.figma.com/proto/MHjmhIuqmf4HZ12GmzSF2L/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B7%D0%BE%D0%B2%D0%B0-%D1%8D%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%82%D0%BE%D1%80%D0%B0?type=design&node-id=421-834&t=XmGCnhDUjKthQkvN-0&scaling=min-zoom&page-id=137%3A4)||
-| | | |
+|AuthConfirmation|[https://tow-truck-for-cars-and-trucks.github.io/Tow-track-frontend/](https://tow-truck-for-cars-and-trucks.github.io/Tow-track-frontend/)|это ссылочка на сторибук (надеюсь рабочая) для дизайн-ревью. в этих компонентах на данный момент не хватает попапов (пока не полностью готовы). еще нет отзывов (они реализованы, но сторибук не подтягивает бек, с чипсами с тарифом и типом машины тоже самое). по карте сразу уточню - кастомный плейсмарк я пока не делала , он довольно запарный, решила отложить на чуть попозже (там пока что родной от Яндекса)|
+||| |
+||| |
 
 ### Backend:
 
@@ -82,7 +84,9 @@
 |Доработал модель, вью и сериализаторы для отзывов #46|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/46](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/46)| |
 |Fix/towtruck #48|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/48](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/48)|Я немного поменял код и разделил апи юзера и всего остального. Изменения пока в моей ветке fix/towtruck. Пока не работает админка и импорт данных (потому что модельки поменялись немного. Есть два варианта. 1 я мержу в девелоп свою ветку  и дальше допиливаем или пока все оставляю в своей а кто может ее стягивает и тестит. Но в идеале сегодня проверить весь апи чтобы работал. Если Андрей сделает статусы для ордера то их также добавить. И залить на серв. ну и пофиксить админку и импорт.|
 |Fix/towtruck #48|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/48](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/48)| |
-||| |
+|Chernyy/order #51|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/51](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/51)|пофиксил отзывы|
+|Правка фикстур #52|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/52](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/52)|Фукстуры грузят|
+|Chernyy/order #61|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/61](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/61)| |
 ||| |
 ||| |
 
@@ -157,6 +161,17 @@
 |Feature/form #73|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/73](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/73)|подготовила форму к отправке, данные сохраняются в localstorage, пока в сабмите console.log, в будущем - отправка на бек. получилось нечто длинное и хотелось бы порефакторить это все, но пока идей нет как это сделать. p.s если честно очень хочется переназвать transports в create-order или что-то вроде того, по логике как будто больше подходит|
 |fix: fix component Comments #76|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/76](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/76)| |
 |запрос на бек|[http://ttexpress.acceleratorpracticum.ru/api](http://ttexpress.acceleratorpracticum.ru/api)|я сделала вчера запрос на бек за тарифом, типом машины и фидбеками, они уходят, все ок, но возвращать там пока нечего, поэтому эти части сейчас будут без данных. Есть свободные запросы, которые нужно сделать на авторизацию, регистрацию - их пока не встраивать, пусть только в файле апи лежат, то же самое с заказом для env файла: REACT_APP_BASE_URL =|
+|Дата и Время|[https://learn.javascript.ru/datetime](https://learn.javascript.ru/datetime)|делать какой-то маппер где ты месяц 11(который в дате будет 10, потому что считаем с 0), который будешь получать как Ноябрь, так вот прописать для всех месяцев. доставать отдельно из даты число. со временем вообще песня. надо тоже прикручивать текующую дату и ней добавлять 2 часа, чтобы показывать время. при этом все это делать каким-то эффектом или еще чем хз, чтобы если пользователь выбирает следующий день - у него сбросились значения времени. это на самом деле довольно запарная задачка|
+|Compare changes|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/compare/feature%2Fvalidation?expand=1](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/compare/feature%2Fvalidation?expand=1)|добавила валидацию на регистрацию, авторизацию и создание заказов. там теперь регулярки на почту и имя/фамилию, подтверждение пароля тоже работает. ну и теперь еще с бека возвращаются отзывы, тип машины и тариф. еще подключала yup|
+|user_list. DjoserViewSet.|[http://ttexpress.acceleratorpracticum.ru/redoc/#tag/user](http://ttexpress.acceleratorpracticum.ru/redoc/#tag/user)|проверяй в постмане запросы если хочешь прям отправлять на бек. а по минимуму просто апи файл сделать|
+|REACT_APP_BASE_URL =|[http://ttexpress.acceleratorpracticum.ru/api](http://ttexpress.acceleratorpracticum.ru/api)|это в env твой локальный добавить|
+|fix: accordion paddings fixed #79|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/79](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/79)|мини пул реквестик на фикс отступов|
+|fix: comment max symbols 100 #80|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/80](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/80)|Фикс комментария, сейчас максимум 100 символов|
+|feat: added auth and reg api, small fixes #83|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/83/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/83/files)| |
+|fix: key and request rerenders fixed #84|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/84](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/84)| |
+||| |
+||| |
+||| |
 ||| |
 ||| |
 ||| |
@@ -194,7 +209,12 @@
 |Общий организационный документ|[https://docs.google.com/spreadsheets/d/1w3-ehYc5nUn2hHkRE-3uUfrIpiimh3w4RPCNxAX23b0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1w3-ehYc5nUn2hHkRE-3uUfrIpiimh3w4RPCNxAX23b0/edit?usp=sharing)||
 |Канбан доска + репозитории|[https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1](https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1)||
 |Гугл-календарь со всеми проектными активностями|[https://calendar.google.com/calendar/u/0?cid=NzY5YjExMDI4MWU0ZjE2Nzg5N2RiMzZhZjdhNGFlZDY3OWYwNzNjMzE1MzllZDAyY2IzMWJkY2JmYmI1NTIzMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t](https://calendar.google.com/calendar/u/0?cid=NzY5YjExMDI4MWU0ZjE2Nzg5N2RiMzZhZjdhNGFlZDY3OWYwNzNjMzE1MzllZDAyY2IzMWJkY2JmYmI1NTIzMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)| |
-| | | |
+|Презентация "Питчинг. TT Express"|[https://docs.google.com/presentation/d/1f4bvChnd5GCUTixZMa2PRmg1m_AgeqXxhl6W08ueSws/edit#slide=id.g4dfce81f19_0_45](https://docs.google.com/presentation/d/1f4bvChnd5GCUTixZMa2PRmg1m_AgeqXxhl6W08ueSws/edit#slide=id.g4dfce81f19_0_45)| |
+||| |
+||| |
+||| |
+||| |
+||| |
 
 ***
 
