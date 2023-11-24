@@ -171,7 +171,7 @@
 |fix: comment max symbols 100 #80|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/80](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/80)|Фикс комментария, сейчас максимум 100 символов|
 |feat: added auth and reg api, small fixes #83|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/83/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/83/files)| |
 |fix: key and request rerenders fixed #84|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/84](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/84)| |
-||| |
+|feat: headers have been added #86|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/86](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/86)| |
 ||| |
 ||| |
 ||| |
