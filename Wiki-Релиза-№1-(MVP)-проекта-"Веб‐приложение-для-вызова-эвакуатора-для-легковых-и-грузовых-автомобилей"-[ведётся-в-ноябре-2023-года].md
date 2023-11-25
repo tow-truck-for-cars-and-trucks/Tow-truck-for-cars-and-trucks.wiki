@@ -175,7 +175,7 @@
 |fix: key and request rerenders fixed #84|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/84](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/84)| |
 |feat: headers have been added #86|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/86](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/86)| |
 |feat: localstorage has been fixed, refactoring feedbacks requests #87|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/87](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/87)|пофиксила свою часть замечаний по ревью|
-||| |
+|Fix/design review #88|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/88](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/88)|Фикс дизайн ревью + фикс компонентов с 3 ревью|
 ||| |
 ||| |
 ||| |
