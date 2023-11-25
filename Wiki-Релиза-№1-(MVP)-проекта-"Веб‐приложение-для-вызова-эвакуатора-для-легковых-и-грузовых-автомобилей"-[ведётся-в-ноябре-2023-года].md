@@ -34,6 +34,8 @@
 |Ревью Front от 12.11, 1 месяц, 2 неделя|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/36](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/36)| |
 |Ревью Front от 17.11, 1 месяц, 3 неделя|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/57](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/57)|second review iteration #57|
 |Ревью Design от 18.11, 1 месяц, 3 неделя|[https://www.loom.com/share/b785cfa0e0fd4245a553d223c41c4f30?sid=6833a16a-e8a4-465c-a618-7ccaf065fbbf](https://www.loom.com/share/b785cfa0e0fd4245a553d223c41c4f30?sid=6833a16a-e8a4-465c-a618-7ccaf065fbbf)| |
+|Ревью Front от 25.11, 1 месяц, 4 неделя|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/85](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/85)|"если вы там сохраняете пароли в localStorage, то пароли нельзя сохранять. И вообще юзерскую инфу нельзя сохранять пока юзер не залогинился. А когда разлогинился, то надо всю такую инфу удалить"|
+||| |
 ||| |
 ||| |
 
@@ -172,7 +174,7 @@
 |feat: added auth and reg api, small fixes #83|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/83/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/83/files)| |
 |fix: key and request rerenders fixed #84|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/84](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/84)| |
 |feat: headers have been added #86|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/86](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/86)| |
-||| |
+|feat: localstorage has been fixed, refactoring feedbacks requests #87|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/87](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/87)|пофиксила свою часть замечаний по ревью|
 ||| |
 ||| |
 ||| |
@@ -198,7 +200,7 @@
 |TTE мапка|[https://drive.google.com/file/d/1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh/view](https://drive.google.com/file/d/1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh/view)| |
 ||[https://app.diagrams.net/#G1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh](https://app.diagrams.net/#G1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh)| |
 |Чек-листы_Интернет магазин мебели|[https://docs.google.com/spreadsheets/d/1E3DobxX0egxSaNLPo1EuObn9l2GUAkGHnr1oeyTbqbw/edit#gid=899462569](https://docs.google.com/spreadsheets/d/1E3DobxX0egxSaNLPo1EuObn9l2GUAkGHnr1oeyTbqbw/edit#gid=899462569)| |
-||| |
+|third review #85|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/85](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/85)|"если вы там сохраняете пароли в localStorage, то пароли нельзя сохранять. И вообще юзерскую инфу нельзя сохранять пока юзер не залогинился. А когда разлогинился, то надо всю такую инфу удалить"|
 ||| |
 ||| |
 
