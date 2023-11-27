@@ -176,6 +176,8 @@
 |feat: headers have been added #86|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/86](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/86)| |
 |feat: localstorage has been fixed, refactoring feedbacks requests #87|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/87](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/87)|пофиксила свою часть замечаний по ревью|
 |Fix/design review #88|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/88](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/88)|Фикс дизайн ревью + фикс компонентов с 3 ревью|
+|Feature/deferred order #90|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/90](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/90)|готов попап с отложенным заказом|
+|API Documentation for TowTruckExpress|[http://ttexpress.acceleratorpracticum.ru/swagger/](http://ttexpress.acceleratorpracticum.ru/swagger/)|перезалили бек на серв для удобства теперь все запросы будут через апи. включая регистрацию и авторизацию. Они теперь все есть в доке.|
 ||| |
 ||| |
 ||| |
