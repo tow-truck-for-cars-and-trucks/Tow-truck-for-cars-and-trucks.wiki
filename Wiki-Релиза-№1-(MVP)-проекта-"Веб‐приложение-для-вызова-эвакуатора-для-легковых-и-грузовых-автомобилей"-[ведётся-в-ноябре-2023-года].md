@@ -91,6 +91,8 @@
 |Chernyy/order #51|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/51](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/51)|пофиксил отзывы|
 |Правка фикстур #52|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/52](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/52)|Фукстуры грузят|
 |Chernyy/order #61|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/61](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/61)| |
+|Chernyy/order #75|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/75](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/75)|стоимость возвращается с бека + немного пофиксила меню|
+||| |
 ||| |
 ||| |
 
@@ -178,6 +180,7 @@
 |Fix/design review #88|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/88](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/88)|Фикс дизайн ревью + фикс компонентов с 3 ревью|
 |Feature/deferred order #90|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/90](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/90)|готов попап с отложенным заказом|
 |API Documentation for TowTruckExpress|[http://ttexpress.acceleratorpracticum.ru/swagger/](http://ttexpress.acceleratorpracticum.ru/swagger/)|перезалили бек на серв для удобства теперь все запросы будут через апи. включая регистрацию и авторизацию. Они теперь все есть в доке.|
+|Feature/total price #93|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/93/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/93/files)| |
 ||| |
 ||| |
 ||| |
@@ -216,7 +219,6 @@
 |Канбан доска + репозитории|[https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1](https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1)||
 |Гугл-календарь со всеми проектными активностями|[https://calendar.google.com/calendar/u/0?cid=NzY5YjExMDI4MWU0ZjE2Nzg5N2RiMzZhZjdhNGFlZDY3OWYwNzNjMzE1MzllZDAyY2IzMWJkY2JmYmI1NTIzMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t](https://calendar.google.com/calendar/u/0?cid=NzY5YjExMDI4MWU0ZjE2Nzg5N2RiMzZhZjdhNGFlZDY3OWYwNzNjMzE1MzllZDAyY2IzMWJkY2JmYmI1NTIzMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)| |
 |Презентация "Питчинг. TT Express"|[https://docs.google.com/presentation/d/1f4bvChnd5GCUTixZMa2PRmg1m_AgeqXxhl6W08ueSws/edit#slide=id.g4dfce81f19_0_45](https://docs.google.com/presentation/d/1f4bvChnd5GCUTixZMa2PRmg1m_AgeqXxhl6W08ueSws/edit#slide=id.g4dfce81f19_0_45)| |
-||| |
 ||| |
 ||| |
 ||| |
