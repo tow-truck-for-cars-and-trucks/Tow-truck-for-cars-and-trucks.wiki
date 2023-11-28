@@ -92,7 +92,7 @@
 |Правка фикстур #52|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/52](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/52)|Фукстуры грузят|
 |Chernyy/order #61|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/61](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/61)| |
 |Chernyy/order #75|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/75](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/75)|стоимость возвращается с бека + немного пофиксила меню|
-||| |
+|Chernyy/order #77|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/77](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/77)| |
 ||| |
 ||| |
 
@@ -181,7 +181,9 @@
 |Feature/deferred order #90|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/90](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/90)|готов попап с отложенным заказом|
 |API Documentation for TowTruckExpress|[http://ttexpress.acceleratorpracticum.ru/swagger/](http://ttexpress.acceleratorpracticum.ru/swagger/)|перезалили бек на серв для удобства теперь все запросы будут через апи. включая регистрацию и авторизацию. Они теперь все есть в доке.|
 |Feature/total price #93|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/93/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/93/files)| |
-||| |
+|Feature/total price #93|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/93/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/93/files)|стоимость возвращается с бека + немного пофиксила меню|
+|fix: fix/delete-text, order button, driver tel #94|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/94](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/94)|Исправлен крестик на коменте. Фикс кнопки оформить заказ на Main и OrderSuccess. Добавлен вызов водителя|
+|Add docker, workflow #95|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/95](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/95)| |
 ||| |
 ||| |
 
@@ -254,12 +256,13 @@
 |-|-|-|-|-|-|
 
 
-### Интеграционные требования:
-(появятся позже)
+### Интеграционный лист:
 
-|-|-|-|-|-|-|
-|-|-|-|-|-|-|
-|-|-|-|-|-|-|
+|Наименование ресурса|Ссылка на ресурс|Описание|
+|-|-|-|
+|Геосаджест|[https://yandex.ru/maps-api/products/suggest-api#tariffs](https://yandex.ru/maps-api/products/suggest-api#tariffs)|Интеграция для подсказок юзеру адресов|
+|-|-|-|
+|-|-|-|
 
 ***
 
