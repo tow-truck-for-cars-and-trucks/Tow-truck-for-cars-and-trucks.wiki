@@ -219,6 +219,7 @@
 |***Название артефакта***|***Ссылка:***|***Доп. Сведения:***|
 |:-:|:-:|:-:|
 |Доска Miro|[https://miro.com/app/board/uXjVNUg0pqE=/](https://miro.com/app/board/uXjVNUg0pqE=/)|пароль:12341234|
+|Канбан-доска|[https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1](https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1)| |
 |Гайды|[https://disk.yandex.ru/d/DA710o6FGz4R9w](https://disk.yandex.ru/d/DA710o6FGz4R9w)||
 |Общий организационный документ|[https://docs.google.com/spreadsheets/d/1w3-ehYc5nUn2hHkRE-3uUfrIpiimh3w4RPCNxAX23b0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1w3-ehYc5nUn2hHkRE-3uUfrIpiimh3w4RPCNxAX23b0/edit?usp=sharing)||
 |Канбан доска + репозитории|[https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1](https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1)||
