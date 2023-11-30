@@ -36,8 +36,6 @@
 |Ревью Design от 18.11, 1 месяц, 3 неделя|[https://www.loom.com/share/b785cfa0e0fd4245a553d223c41c4f30?sid=6833a16a-e8a4-465c-a618-7ccaf065fbbf](https://www.loom.com/share/b785cfa0e0fd4245a553d223c41c4f30?sid=6833a16a-e8a4-465c-a618-7ccaf065fbbf)| |
 |Ревью Front от 25.11, 1 месяц, 4 неделя|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/85](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/85)|"если вы там сохраняете пароли в localStorage, то пароли нельзя сохранять. И вообще юзерскую инфу нельзя сохранять пока юзер не залогинился. А когда разлогинился, то надо всю такую инфу удалить"|
 ||| |
-||| |
-||| |
 
 ### Аналитика:
 
@@ -48,7 +46,6 @@
 |User Story Map (miro)|[https://miro.com/app/board/uXjVNSv5vlY=/?share_link_id=127809606801](https://miro.com/app/board/uXjVNSv5vlY=/?share_link_id=127809606801)| |
 |диаграмма 22, страница 19|[http://imlearning.ru/netcat_files/file/FSIS/%D0%A4%D0%A1%D0%98%D0%A1_%D1%81%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-7_%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf](http://imlearning.ru/netcat_files/file/FSIS/%D0%A4%D0%A1%D0%98%D0%A1_%D1%81%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-7_%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf)|Sequence можно расписывать очень подробно, со всеми вызовами фронта-бэка и походами в базу. Или расписывать верхнеуровнево, чтобы по нему разработчики могли составить список необходимость методов АПИ, например|
 |Таблица "Требования к валидации полей ввода"|[https://docs.google.com/spreadsheets/d/10uT-L2XYkGL8fBy5oP1rdyHQ5ZUOyc5E8uqlXtMKNbU/edit#gid=411658997](https://docs.google.com/spreadsheets/d/10uT-L2XYkGL8fBy5oP1rdyHQ5ZUOyc5E8uqlXtMKNbU/edit#gid=411658997)| |
-||| |
 ||| |
 
 ### Дизайн:
@@ -61,7 +58,6 @@
 |AuthConfirmation|[https://tow-truck-for-cars-and-trucks.github.io/Tow-track-frontend/](https://tow-truck-for-cars-and-trucks.github.io/Tow-track-frontend/)|это ссылочка на сторибук (надеюсь рабочая) для дизайн-ревью. в этих компонентах на данный момент не хватает попапов (пока не полностью готовы). еще нет отзывов (они реализованы, но сторибук не подтягивает бек, с чипсами с тарифом и типом машины тоже самое). по карте сразу уточню - кастомный плейсмарк я пока не делала , он довольно запарный, решила отложить на чуть попозже (там пока что родной от Яндекса)|
 |Dartanyun/views fix #80|[https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/80](https://github.com/tow-truck-for-cars-and-trucks/Tow-truck-backend/pull/80)|ПР по задаче|
 |Documentation|[https://docs.djangoproject.com/en/4.2/ref/contrib/auth/#django.contrib.auth.models.User.is_active](https://docs.djangoproject.com/en/4.2/ref/contrib/auth/#django.contrib.auth.models.User.is_active)|django.contrib.auth|
-||| |
 ||| |
 
 ### Backend:
@@ -193,7 +189,6 @@
 |feat: confirm order request. Other small fixes #107|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/107/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/107/files)|Подтверждение заказа и страница успешного заказа. Нужно еще доделывать|
 |fix: changed url api #108|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/108](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/108)|Ребят, очень важно!!! Чтобы при деплое не было проблем в env файле у себя уберите /api и добавляйте его непосредственно в запросе (типа /api/feedback/). baseUrl: REACT_APP_BASE_URL || '' " - а это то, что надо подставить в baseUrl. наш baseUrl не подтягивается даже если его добавить в env на сервере и потом вместо него приходит undefined. не уверена, что это хорошая практика, но другого выхода у нас пока нет|
 ||| |
-||| |
 
 ### QA:
 
@@ -216,7 +211,7 @@
 ||[https://app.diagrams.net/#G1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh](https://app.diagrams.net/#G1HXKMsgGpMziWrlXPA-ICIR43dlGFadGh)| |
 |Чек-листы_Интернет магазин мебели|[https://docs.google.com/spreadsheets/d/1E3DobxX0egxSaNLPo1EuObn9l2GUAkGHnr1oeyTbqbw/edit#gid=899462569](https://docs.google.com/spreadsheets/d/1E3DobxX0egxSaNLPo1EuObn9l2GUAkGHnr1oeyTbqbw/edit#gid=899462569)| |
 |third review #85|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/85](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/85)|"если вы там сохраняете пароли в localStorage, то пароли нельзя сохранять. И вообще юзерскую инфу нельзя сохранять пока юзер не залогинился. А когда разлогинился, то надо всю такую инфу удалить"|
-||| |
+|Сторибук|[https://tow-truck-for-cars-and-trucks.github.io/Tow-track-frontend/?path=/docs/entities-authconfirmation--docs](https://tow-truck-for-cars-and-trucks.github.io/Tow-track-frontend/?path=/docs/entities-authconfirmation--docs)|страница регистрации/входа сделана в соответствии с макетом|
 ||| |
 
 ### Совместная работа:
@@ -229,9 +224,6 @@
 |Канбан доска + репозитории|[https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1](https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1)||
 |Гугл-календарь со всеми проектными активностями|[https://calendar.google.com/calendar/u/0?cid=NzY5YjExMDI4MWU0ZjE2Nzg5N2RiMzZhZjdhNGFlZDY3OWYwNzNjMzE1MzllZDAyY2IzMWJkY2JmYmI1NTIzMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t](https://calendar.google.com/calendar/u/0?cid=NzY5YjExMDI4MWU0ZjE2Nzg5N2RiMzZhZjdhNGFlZDY3OWYwNzNjMzE1MzllZDAyY2IzMWJkY2JmYmI1NTIzMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)| |
 |Презентация "Питчинг. TT Express"|[https://docs.google.com/presentation/d/1f4bvChnd5GCUTixZMa2PRmg1m_AgeqXxhl6W08ueSws/edit#slide=id.g4dfce81f19_0_45](https://docs.google.com/presentation/d/1f4bvChnd5GCUTixZMa2PRmg1m_AgeqXxhl6W08ueSws/edit#slide=id.g4dfce81f19_0_45)| |
-||| |
-||| |
-||| |
 ||| |
 
 ***
@@ -270,7 +262,6 @@
 |-|-|-|
 |Геосаджест|[https://yandex.ru/maps-api/products/suggest-api#tariffs](https://yandex.ru/maps-api/products/suggest-api#tariffs)|Интеграция для подсказок юзеру адресов|
 |-|-|-|
-|-|-|-|
 
 ***
 
@@ -308,8 +299,7 @@
 |Выпускники PM базово утверждают дизайн от выпускников Дизайнеров| | |
 |Ментор Front ревью (4 раза в мес.) и Ментор Back ревью (4 раза в мес.)|Еженедельно| |
 | | | |
-| | | |
-|***Полезняшки***| | |
+|***Полезняшки для PM-ов***| | |
 | | | |
 |все команды Акселератора Яндекс Практикума задают вопросы менторам в соответствующей вкладке файла| |[https://docs.google.com/spreadsheets/d/1rjGn52ybOTHfXT-fIMrqVh15jAvlDWtMxtCul97X16o/edit#gid=0](https://docs.google.com/spreadsheets/d/1rjGn52ybOTHfXT-fIMrqVh15jAvlDWtMxtCul97X16o/edit#gid=0)|
 |Почта куратора Алексея Цуркан| |alexeytsurkan85@gmail.com|
