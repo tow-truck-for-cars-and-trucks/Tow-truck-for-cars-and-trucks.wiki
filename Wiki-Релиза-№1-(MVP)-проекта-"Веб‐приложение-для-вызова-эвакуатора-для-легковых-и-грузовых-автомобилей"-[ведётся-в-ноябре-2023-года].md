@@ -191,6 +191,9 @@
 |fix: fix schema validation,eye icon, localStorage register #109|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/109](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/109)|исправила валидацию в соответствии с требованиями SA, вроде как починила иконку скрыть/показать пароль (это узнаем на деплое) и подправила сохранение полей в localStorage|
 |fix: order redirect fixed #110|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/110](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/110)|я пофиксила редирект с авторизации на подтверждение заказа (если пользователь до этого не был авторизован). сейчас вроде наконец-то норм работает(и надеюсь ничего не отвалится)|
 |feat: patch request active order has been added #111|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/111](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/111)|начало patch на активный заказ положено, но пока без get|
+|feat: confirm order request. Other small fixes #107|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/107/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/107/files)|вроде приходит теперь активный заказ|
+|feat: cancelled order + fix button total price #112|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/112](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/112)|добавлены отмененные заказы + фикс кнопки оформить заказ|
+|fix: card and feedbacks styles fixed #113|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/113](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/113)|небольшие фиксы по макету|
 ||| |
 
 ### QA:
