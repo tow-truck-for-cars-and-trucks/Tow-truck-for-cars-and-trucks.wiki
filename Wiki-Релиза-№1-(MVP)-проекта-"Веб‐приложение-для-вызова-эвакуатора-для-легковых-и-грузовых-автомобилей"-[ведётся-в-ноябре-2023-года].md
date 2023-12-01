@@ -188,6 +188,9 @@
 |fix: max 768px + call in header #104|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/104](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/104)|768разрешенеи + телефон в хэдэре|
 |feat: confirm order request. Other small fixes #107|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/107/files](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/107/files)|Подтверждение заказа и страница успешного заказа. Нужно еще доделывать|
 |fix: changed url api #108|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/108](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/108)|Ребят, очень важно!!! Чтобы при деплое не было проблем в env файле у себя уберите /api и добавляйте его непосредственно в запросе (типа /api/feedback/). baseUrl: REACT_APP_BASE_URL || '' " - а это то, что надо подставить в baseUrl. наш baseUrl не подтягивается даже если его добавить в env на сервере и потом вместо него приходит undefined. не уверена, что это хорошая практика, но другого выхода у нас пока нет|
+|fix: fix schema validation,eye icon, localStorage register #109|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/109](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/109)|исправила валидацию в соответствии с требованиями SA, вроде как починила иконку скрыть/показать пароль (это узнаем на деплое) и подправила сохранение полей в localStorage|
+|fix: order redirect fixed #110|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/110](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/110)|я пофиксила редирект с авторизации на подтверждение заказа (если пользователь до этого не был авторизован). сейчас вроде наконец-то норм работает(и надеюсь ничего не отвалится)|
+|feat: patch request active order has been added #111|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/111](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/111)|начало patch на активный заказ положено, но пока без get|
 ||| |
 
 ### QA:
@@ -225,6 +228,7 @@
 |Канбан доска + репозитории|[https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1](https://github.com/orgs/tow-truck-for-cars-and-trucks/projects/1/views/1)||
 |Гугл-календарь со всеми проектными активностями|[https://calendar.google.com/calendar/u/0?cid=NzY5YjExMDI4MWU0ZjE2Nzg5N2RiMzZhZjdhNGFlZDY3OWYwNzNjMzE1MzllZDAyY2IzMWJkY2JmYmI1NTIzMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t](https://calendar.google.com/calendar/u/0?cid=NzY5YjExMDI4MWU0ZjE2Nzg5N2RiMzZhZjdhNGFlZDY3OWYwNzNjMzE1MzllZDAyY2IzMWJkY2JmYmI1NTIzMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)| |
 |Презентация "Питчинг. TT Express"|[https://docs.google.com/presentation/d/1f4bvChnd5GCUTixZMa2PRmg1m_AgeqXxhl6W08ueSws/edit#slide=id.g4dfce81f19_0_45](https://docs.google.com/presentation/d/1f4bvChnd5GCUTixZMa2PRmg1m_AgeqXxhl6W08ueSws/edit#slide=id.g4dfce81f19_0_45)| |
+|Рабочая версия приложения|[http://ttexpress.acceleratorpracticum.ru/#header](http://ttexpress.acceleratorpracticum.ru/#header)| |
 ||| |
 
 ***
