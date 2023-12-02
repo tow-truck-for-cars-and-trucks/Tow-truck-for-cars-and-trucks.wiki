@@ -218,6 +218,7 @@
 |Чек-листы_Интернет магазин мебели|[https://docs.google.com/spreadsheets/d/1E3DobxX0egxSaNLPo1EuObn9l2GUAkGHnr1oeyTbqbw/edit#gid=899462569](https://docs.google.com/spreadsheets/d/1E3DobxX0egxSaNLPo1EuObn9l2GUAkGHnr1oeyTbqbw/edit#gid=899462569)| |
 |third review #85|[https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/85](https://github.com/tow-truck-for-cars-and-trucks/Tow-track-frontend/pull/85)|"если вы там сохраняете пароли в localStorage, то пароли нельзя сохранять. И вообще юзерскую инфу нельзя сохранять пока юзер не залогинился. А когда разлогинился, то надо всю такую инфу удалить"|
 |Сторибук|[https://tow-truck-for-cars-and-trucks.github.io/Tow-track-frontend/?path=/docs/entities-authconfirmation--docs](https://tow-truck-for-cars-and-trucks.github.io/Tow-track-frontend/?path=/docs/entities-authconfirmation--docs)|страница регистрации/входа сделана в соответствии с макетом|
+|Чек-лист|[https://docs.google.com/spreadsheets/d/1JnQIKmjIILYpB6-A9lcAMcwOxYzifWL0dEySDH2-7P4/edit#gid=0](https://docs.google.com/spreadsheets/d/1JnQIKmjIILYpB6-A9lcAMcwOxYzifWL0dEySDH2-7P4/edit#gid=0)| |
 ||| |
 
 ### Совместная работа:
